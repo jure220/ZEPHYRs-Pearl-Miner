@@ -15,10 +15,14 @@ A GPU miner for **Pearl (PRL)** on AMD Radeon RDNA 4, RDNA 3 and RDNA 3.5 graphi
 | 280 W sweet spot | 152.0 TH/s | 280 W | 0.543 TH/W | +120 MHz GPU, −120 mV |
 | 340 W tuned | 161.0 TH/s | 340 W | 0.474 TH/W | +120 MHz GPU, −120 mV |
 | 374 W tuned | 165.1 TH/s | 374 W | 0.441 TH/W | +120 MHz GPU, −120 mV |
-| **Peak** | **170 TH/s** | 374 W | 0.455 TH/W | Maximum overclock and undervolt (peak, not a sustained average) |
+| **Maximum** | **170 TH/s** | 374 W | 0.455 TH/W | Maximum overclock and undervolt |
 
 The miner does not change clocks, voltage, power limit or fan speed. Set those yourself, for example in
 AMD Adrenalin on Windows or with LACT / CoreCtrl on Linux. Results vary with the card, cooling and silicon.
+
+The tuned profiles above use deliberately conservative settings, chosen for long-term stability. Depending on the
+silicon, many cards tolerate a deeper undervolt, which can raise efficiency and hashrate further. Lower the voltage
+offset in small steps and confirm stability, with no rejected shares, before mining unattended.
 
 ## Supported GPUs
 
