@@ -1,0 +1,65 @@
+ZEPHYR's Pearl GPU Miner - License Agreement
+Copyright (c) 2026 ZEPHYR. All rights reserved.
+
+ZEPHYR's Pearl GPU Miner (the "Software") is proprietary software, protected by copyright law
+and international treaties. It is licensed, not sold. By downloading, installing or running the
+Software you agree to this License. If you do not agree, do not use the Software.
+
+1. WHAT YOU MAY DO
+   You may download, copy and run unmodified copies of the official release packages, free of
+   charge, on any number of computers, for any purpose including commercial mining. You may
+   share unmodified official release packages, complete and with this License, without charge.
+
+2. WHAT YOU MAY NOT DO
+   Except as stated in sections 1 and 4, you may not, and may not help or allow others to:
+   a) modify, patch, alter or create derivative works of the Software, in whole or in part;
+   b) reverse engineer, decompile, disassemble or otherwise try to obtain the source code,
+      algorithms or GPU kernels of the Software;
+   c) remove, disable, reduce, redirect or bypass the developer fee, or change the wallet,
+      pools or schedule it uses;
+   d) bypass, disable or tamper with the Software's integrity seal or any other protection;
+   e) distribute, publish, sell, rent or host modified copies of the Software, or offer the
+      Software or any part of it as part of another product or service;
+   f) remove or change any copyright notice, license text or the developer fee disclosure.
+
+3. DEVELOPER FEE
+   The Software spends a disclosed share of mining time (shown in its startup banner, its HTTP
+   API and its README) mining for the developer. The fee is part of the consideration for this
+   License. Using the Software in any way that avoids the fee is a breach of this License.
+
+4. RIGHTS THAT CANNOT BE EXCLUDED
+   Nothing in this License limits any right you have under applicable law that cannot be waived
+   or limited by contract (for example, rights under EU Directive 2009/24/EC on the legal
+   protection of computer programs). Such acts are allowed only to the extent and for the
+   purposes that the law expressly permits.
+
+5. THIRD-PARTY COMPONENTS
+   The release packages include third-party libraries (such as the AMD ROCm runtime and libnuma
+   on Linux, and OpenSSL and the Microsoft Visual C++ runtime on Windows). They are not part of
+   the Software and are licensed under their own terms, found in the licenses folder of each
+   package. Nothing in this License restricts any right those licenses grant to you. In
+   particular, where a component is licensed under the GNU Lesser General Public License, you
+   may modify that component and use it with the Software for your own use, and reverse
+   engineer the Software only as far as needed to debug such modifications, as that license
+   requires.
+
+6. TERMINATION
+   This License ends automatically, without notice, if you break any of its terms. You must
+   then stop using the Software and destroy all copies. Sections 2, 3, 7 and 8 continue after
+   termination.
+
+7. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+   PURPOSE AND NONINFRINGEMENT. Mining results, hashrates and earnings are not guaranteed.
+
+8. LIMITATION OF LIABILITY
+   TO THE EXTENT PERMITTED BY LAW, IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM,
+   DAMAGES OR OTHER LIABILITY, INCLUDING DAMAGE TO HARDWARE, LOSS OF EARNINGS OR LOSS OF
+   DATA, ARISING FROM OR IN CONNECTION WITH THE SOFTWARE OR ITS USE. Overclocking,
+   undervolting and raising power limits are done entirely at your own risk.
+
+9. GENERAL
+   If any part of this License is held unenforceable, the rest remains in effect. This is the
+   entire agreement between you and the author about the Software. The author may publish
+   new versions of this License with new releases of the Software.
